@@ -1,16 +1,83 @@
-# React + Vite
+# 🎬 React Movie App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern movie search application built with React and powered by The Movie Database (TMDB) API. Users can search for movies, browse results, and save their favorite movies for quick access.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Search movies using TMDB API
+- Display movie posters, titles, and release years
+- Add movies to Favorites
+- Remove movies from Favorites
+- Favorites saved using Local Storage
+- Responsive and clean UI
+- Fast performance with Vite
 
-## React Compiler
+## 🛠️ Built With
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- Vite
+- JavaScript
+- CSS
+- React Context API
+- TMDB API
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+src/
+├── components/
+│   └── MovieCard.jsx
+├── pages/
+│   ├── Home.jsx
+│   └── Favorites.jsx
+├── context/
+│   └── MovieContext.jsx
+├── services/
+│   └── api.js
+├── css/
+└── App.jsx
+```
+
+## ⚙️ Installation
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/your-username/react-movie-app.git
+```
+
+2. Navigate to the project folder
+
+```bash
+cd react-movie-app
+```
+
+3. Install dependencies
+
+```bash
+npm install
+```
+
+4. Start the development server
+
+```bash
+npm run dev
+```
+
+## 🔑 API Setup
+
+This project uses The Movie Database (TMDB) API.
+
+1. Create an account on TMDB.
+2. Generate an API Key.
+3. Add your API key to the API configuration file.
+
+Example:
+
+```javascript
+const API_KEY = "YOUR_API_KEY";
+```
+
+## 🙏 Acknowledgements
+
+Movie data provided by The Movie Database (TMDB).
