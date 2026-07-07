@@ -20,7 +20,7 @@ A modern movie search application built with React and powered by The Movie Data
 - CSS
 - React Context API
 - TMDB API
-
+ 
 ## 📂 Project Structure
 
 ```
